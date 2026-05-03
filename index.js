@@ -2,7 +2,7 @@ const express = require('express')
 const app = express();
 
 app.get("/ping",(req,res)=>{
-    return res.json({
+     res.send({
         statusCode:200,
         success:true,
         message:"pong",
